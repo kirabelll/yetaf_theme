@@ -1,0 +1,19 @@
+[data-theme="ocean"] {
+  --primary-color: #0077be;
+  --primary-dark: #005a8b;
+  --primary-light: #1e88e5;
+  --sidebar-bg: #0077be;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #005a8b;
+  --navbar-bg: #ffffff;
+  --navbar-border: #b3d9f2;
+  --bg-color: #f0f8ff;
+  --text-color: #1a365d;
+  --border-color: #b3d9f2;
+  --card-bg: #ffffff;
+  --accent-color: #00bcd4;
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --error-color: #f44336;
+  --info-color: #2196f3;
+}

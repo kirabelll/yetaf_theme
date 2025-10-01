@@ -1,0 +1,16 @@
+@import "./cotton_candy.bundle.css";
+@import "./cherry.bundle.css";
+@import "./apricot.bundle.css";
+@import "./watermelon.bundle.css";
+@import "./crimson.bundle.css";
+@import "./kira.bundle.css";
+@import "./ocean.bundle.css";
+@import "./forest.bundle.css";
+@import "./sunset.bundle.css";
+@import "./midnight.bundle.css";
+@import "./crimson.bundle.css";
+
+.app-logo {
+  min-height: 40px !important;
+  width: auto !important;
+}

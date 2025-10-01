@@ -1,0 +1,19 @@
+[data-theme="forest"] {
+  --primary-color: #2e7d32;
+  --primary-dark: #1b5e20;
+  --primary-light: #4caf50;
+  --sidebar-bg: #2e7d32;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #1b5e20;
+  --navbar-bg: #ffffff;
+  --navbar-border: #c8e6c9;
+  --bg-color: #f1f8e9;
+  --text-color: #1b5e20;
+  --border-color: #c8e6c9;
+  --card-bg: #ffffff;
+  --accent-color: #66bb6a;
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --error-color: #f44336;
+  --info-color: #2196f3;
+}

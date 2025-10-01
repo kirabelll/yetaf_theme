@@ -1,0 +1,20 @@
+[data-theme="midnight"] {
+  --primary-color: #6a1b9a;
+  --primary-dark: #4a148c;
+  --primary-light: #8e24aa;
+  --sidebar-bg: #6a1b9a;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #4a148c;
+  --navbar-bg: #1a1a1a;
+  --navbar-border: #424242;
+  --bg-color: #121212;
+  --text-color: #e1bee7;
+  --border-color: #424242;
+  --card-bg: #1e1e1e;
+  --accent-color: #ab47bc;
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --error-color: #f44336;
+  --info-color: #2196f3;
+  color-scheme: dark;
+}

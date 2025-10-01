@@ -1,0 +1,19 @@
+[data-theme="sunset"] {
+  --primary-color: #ff6b35;
+  --primary-dark: #e55100;
+  --primary-light: #ff8a65;
+  --sidebar-bg: #ff6b35;
+  --sidebar-text: #ffffff;
+  --sidebar-hover: #e55100;
+  --navbar-bg: #ffffff;
+  --navbar-border: #ffccbc;
+  --bg-color: #fff3e0;
+  --text-color: #bf360c;
+  --border-color: #ffccbc;
+  --card-bg: #ffffff;
+  --accent-color: #ff4081;
+  --success-color: #4caf50;
+  --warning-color: #ff9800;
+  --error-color: #f44336;
+  --info-color: #2196f3;
+}

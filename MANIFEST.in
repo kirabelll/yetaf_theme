@@ -1,0 +1,18 @@
+include MANIFEST.in
+include requirements.txt
+include *.json
+include *.md
+include *.py
+include *.txt
+recursive-include taf_theme *.css
+recursive-include taf_theme *.csv
+recursive-include taf_theme *.html
+recursive-include taf_theme *.ico
+recursive-include taf_theme *.js
+recursive-include taf_theme *.json
+recursive-include taf_theme *.md
+recursive-include taf_theme *.png
+recursive-include taf_theme *.py
+recursive-include taf_theme *.svg
+recursive-include taf_theme *.txt
+recursive-exclude taf_theme *.pyc
